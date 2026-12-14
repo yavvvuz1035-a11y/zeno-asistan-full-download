@@ -1,7 +1,7 @@
 @echo off
 setlocal
 set "base=https://raw.githubusercontent.com/yavvvuz1035-a11y/zeno-asistan-full-download/main/dist/full-partlar"
-set "tmp=%TEMP%\Neon-Asistan-Full"
+set "tmp=%TEMP%\Neon-Asistan-Fixed"
 if not exist "%tmp%" mkdir "%tmp%"
 for %%N in (000 001 002 003 004 005 006 007 008) do (
   echo Indiriliyor: %%N / 008
@@ -12,13 +12,13 @@ for %%N in (000 001 002 003 004 005 006 007 008) do (
     exit /b 1
   )
 )
-del /q "%~dp0Neon-Asistan-Full.zip" 2>nul
-copy /b "%tmp%\Zeno-Asistan.exe.part000"+"%tmp%\Zeno-Asistan.exe.part001"+"%tmp%\Zeno-Asistan.exe.part002"+"%tmp%\Zeno-Asistan.exe.part003"+"%tmp%\Zeno-Asistan.exe.part004"+"%tmp%\Zeno-Asistan.exe.part005"+"%tmp%\Zeno-Asistan.exe.part006"+"%tmp%\Zeno-Asistan.exe.part007"+"%tmp%\Zeno-Asistan.exe.part008" "%~dp0Neon-Asistan-Full.zip"
+del /q "%~dp0Neon-Asistan-Fixed.zip" 2>nul
+copy /b "%tmp%\Zeno-Asistan.exe.part000"+"%tmp%\Zeno-Asistan.exe.part001"+"%tmp%\Zeno-Asistan.exe.part002"+"%tmp%\Zeno-Asistan.exe.part003"+"%tmp%\Zeno-Asistan.exe.part004"+"%tmp%\Zeno-Asistan.exe.part005"+"%tmp%\Zeno-Asistan.exe.part006"+"%tmp%\Zeno-Asistan.exe.part007"+"%tmp%\Zeno-Asistan.exe.part008" "%~dp0Neon-Asistan-Fixed.zip"
 if errorlevel 1 (
   echo ZIP birlestirilemedi.
   pause
   exit /b 1
 )
-echo Tamamlandi: Neon-Asistan-Full.zip
+echo Tamamlandi: Neon-Asistan-Fixed.zip
 echo ZIP dosyasini cikartin ve Baslat.bat dosyasini calistirin.
 pause
