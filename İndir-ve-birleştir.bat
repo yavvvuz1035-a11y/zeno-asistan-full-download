@@ -12,6 +12,7 @@ for %%N in (000 001 002 003 004 005 006 007 008) do (
     exit /b 1
   )
 )
+del /q "%~dp0Zeno-Asistan-Full.zip" 2>nul
 copy /b "%tmp%\Zeno-Asistan.exe.part000"+"%tmp%\Zeno-Asistan.exe.part001"+"%tmp%\Zeno-Asistan.exe.part002"+"%tmp%\Zeno-Asistan.exe.part003"+"%tmp%\Zeno-Asistan.exe.part004"+"%tmp%\Zeno-Asistan.exe.part005"+"%tmp%\Zeno-Asistan.exe.part006"+"%tmp%\Zeno-Asistan.exe.part007"+"%tmp%\Zeno-Asistan.exe.part008" "%~dp0Zeno-Asistan-Full.zip"
 if errorlevel 1 (
   echo ZIP birlestirilemedi.
